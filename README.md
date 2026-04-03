@@ -1,10 +1,10 @@
-# 🌱 Currently learning DSA, Web Development, Software Engineering
-🎨 Full-stack experience with Next.js, React.js, Node.js, Express.js, MongoDB, Mongoose, Redux,laravel, Mobile Applications
-🔐 Website Penetration Testing & security tools
-🤖 Exploring AI-Integrated Web Development
-💬 Ask me about C++, DSA, JavaScript, Python, ML
-akidislam7720@gmail.com
 
+🌱 Currently learning DSA, Web Development, Software Engineering <br>
+🎨 Full-stack experience with Next.js, React.js, Node.js, Express.js, MongoDB, Mongoose, Redux, Laravel, Mobile Applications <br>
+🔐 Website Penetration Testing & security tools <br>
+🤖 Exploring AI-Integrated Web Development <br>
+💬 Ask me about C++, DSA, JavaScript, Python, ML <br>
+📧 akidislam7720@gmail.com
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/rrajkumar.sanju/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/akid-islam-6752ab298/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Akid Islam) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akidislam7720@gmail.com) 
