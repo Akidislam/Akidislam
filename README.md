@@ -1,5 +1,9 @@
-# 💫 About Me:
-💻 Web Developer | Software Developer | DevOps Engineer  <br>🚀 Building modern, scalable, and efficient applications  <br>⚡ Always learning new technologies
+# 🌱 Currently learning DSA, Web Development, Software Engineering
+🎨 Full-stack experience with Next.js, React.js, Node.js, Express.js, MongoDB, Mongoose, Redux,laravel, Mobile Applications
+🔐 Website Penetration Testing & security tools
+🤖 Exploring AI-Integrated Web Development
+💬 Ask me about C++, DSA, JavaScript, Python, ML
+akidislam7720@gmail.com
 
 
 ## 🌐 Socials:
